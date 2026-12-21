@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "hash": "56decd60e59eeb9b",
- "generatedAt": "2026-12-21T07:38:26.742Z",
+ "hash": "e2431a6807b178f4",
+ "generatedAt": "2026-12-21T12:11:15.347Z",
  "patch": "26.24",
  "ddragonVersion": "16.24.1",
  "champions": [
@@ -9256,10 +9256,11 @@
    "nameEn": "ADAPt",
    "rarity": "silver",
    "live": true,
-   "effect": "Bonus Saldırı Gücün Yetenek Gücüne dönüşür; ayrıca ek Yetenek Gücü kazanırsın.",
+   "effect": "Ek Saldırı Gücün Yetenek Gücüne dönüşür; ayrıca ek Yetenek Gücü kazanırsın.",
    "tags": [
     "ap"
-   ]
+   ],
+   "gameText": "Her bir saldırı gücü başına 1,67 Yetenek Gücüne dönüşür."
   },
   {
    "id": "adaptiveward",
@@ -9282,7 +9283,8 @@
    "effect": "İyileştirme ve kalkanların bir takım arkadaşına verildiğinde daha güçlü olur.",
    "tags": [
     "support"
-   ]
+   ],
+   "gameText": "Takım arkadaşının üstünde kullandığın iyileştirme ve kalkan etkileri %30 güçlenir."
   },
   {
    "id": "apexinventor",
@@ -9293,7 +9295,8 @@
    "effect": "Eşya aktiflerinin bekleme süreleri belirgin şekilde kısalır.",
    "tags": [
     "item"
-   ]
+   ],
+   "gameText": "100 Eşya Hızı (eşya bekleme süresinde %50 azalmaya eşdeğer) kazanırsın.\n\nEşya hızı tüm eşya etkilerinin bekleme sürelerini azaltır."
   },
   {
    "id": "arcaneaxiom",
@@ -9305,7 +9308,8 @@
    "tags": [
     "ult",
     "haste"
-   ]
+   ],
+   "gameText": "Son 3 saniye içinde hasar verdiğin bir şampiyon katledilirse ultinin toplam bekleme süresinin %15–%30 (seviyeye göre) kadarı iade edilir."
   },
   {
    "id": "archmage",
@@ -9316,7 +9320,8 @@
    "effect": "Bir yetenek kullandığında başka bir yeteneğinin bekleme süresinin bir kısmı geri gelir.",
    "tags": [
     "haste"
-   ]
+   ],
+   "gameText": "Bir yetenek kullandığında rasgele başka bir yeteneğin bekleme süresi, kullandığın yeteneğin bekleme süresinin %30 kadarı azalır."
   },
   {
    "id": "armoredimpact",
@@ -9328,7 +9333,8 @@
    "tags": [
     "ad",
     "aoe"
-   ]
+   ],
+   "gameText": "Yetenek kullandıktan sonraki saldırın yakınındaki rakiplere 25–125 (seviyeye göre) (+%220 ek Zırh) İlave Fiziksel Hasar verir."
   },
   {
    "id": "backtobasics",
@@ -9340,7 +9346,8 @@
    "tags": [
     "haste",
     "ap"
-   ]
+   ],
+   "gameText": "Ultin mühürlenir. Yetenek hasarın, iyileştirme gücün ve kalkan gücün %35 artar. Ayrıca 70 Yetenek Hızı kazanırsın."
   },
   {
    "id": "bees",
@@ -9352,7 +9359,8 @@
    "tags": [
     "poke",
     "cc"
-   ]
+   ],
+   "gameText": "Her 15–10 (seviyeye göre) saniyede bir rakip şampiyona isabet eden sonraki yeteneğin hedefe bir arı kovanı gönderir. Kovan hedefine ulaştığında patlar ve arılar yakındaki tüm rakip şampiyonların üstüne sürü halinde üşüşerek onları %20 yavaşlatır ve 2 saniye boyunca 75–140 (seviyeye göre) (+%150 ek Saldırı Gücü + %70 Yetenek Gücü) Büyü Hasarı verir.\n\nArılar isabet etkilerini %40 verimlilikle uygular.\n\nBilinen tüm havacılık kurallarına göre bir arının uçabilmesi mümkün değildir..."
   },
   {
    "id": "bigbrain",
@@ -9364,7 +9372,8 @@
    "tags": [
     "ap",
     "health"
-   ]
+   ],
+   "gameText": "%300 Yetenek Gücü Kalkan kazanırsın. Bu kalkan katledilme halinde veya sona erdikten 70 saniye sonra sıfırlanır."
   },
   {
    "id": "biggestsnowballever",
@@ -9376,7 +9385,8 @@
    "tags": [
     "snowball",
     "cc"
-   ]
+   ],
+   "gameText": "Kartopu 100 Yetenek Hızı kazanır.\n\nKartopun BÜSBÜYÜK olur ve minyonların üstünden geçer. Aynı zamanda şampiyonları 2 saniyeliğine %20 yavaşlatır, 0,75 saniyeliğine havaya savurur ve fazladan 200–350 (seviyeye göre) (+%60 Yetenek Gücü + %100 ek Saldırı Gücü) Hasar verir.\n\nSende yoksa bir Kartopu kazanırsın."
   },
   {
    "id": "bigshot",
@@ -9388,7 +9398,8 @@
    "tags": [
     "crit",
     "ad"
-   ]
+   ],
+   "gameText": "%35 Kritik Vuruş Hasarı, %10 İlave Saldırı Gücü ve 40 İlave Saldırı Gücü kazanırsın.\n\nSaldırı hızının %75 kadarı kritik vuruş hasarına dönüştürülür.\n(%1 Saldırı Hızı %0,67 Kritik Vuruş Hasarına)"
   },
   {
    "id": "bladewaltz",
@@ -9401,7 +9412,8 @@
     "summoner",
     "ad",
     "mobility"
-   ]
+   ],
+   "gameText": "Hedef alınamaz haldeyken rakiplere atılıp 8 defa 30–150 (seviyeye göre) (+%10 ek Saldırı Gücü + %6 Yetenek Gücü) Hasar (%50 İsabet Hasarı verir.) vermeni sağlar."
   },
   {
    "id": "bluebarrier",
@@ -9413,7 +9425,8 @@
    "tags": [
     "mana",
     "health"
-   ]
+   ],
+   "gameText": "1,5 saniyeliğine harcadığın mananın %200–%450 (seviyeye göre) kadarına eşdeğer miktarda kalkan kazanırsın.\n\nEn fazla 300–800 (seviyeye göre) Kalkan sağlar."
   },
   {
    "id": "bluntforce",
@@ -9472,7 +9485,8 @@
     "ad",
     "onhit",
     "stack"
-   ]
+   ],
+   "gameText": "Bir yetenek kullandıktan sonraki ilk saldırın en yakındaki rakibe seker.\n\nHEDEF: Saldırıları rakip şampiyonlara sektir.\n\nÖDÜL: Hedef seviyesi başına 30 SG ve fazladan sekme kazanırsın."
   },
   {
    "id": "brassblast",
@@ -9484,7 +9498,8 @@
    "tags": [
     "summoner",
     "cc"
-   ]
+   ],
+   "gameText": "Bir sihirdar büyünü Zattıri Zort'la değiştirirsin.\n\nGüç Toplamaya Başla: En fazla 1,5 saniye boyunca yoğunlaşarak büyük bir trompet çağırırsın.\n\nBırak: Trompeti çalarak rakipleri geri savurur ve onlara yoğunlaşma süresine bağlı olarak 90–160 (seviyeye göre) (+%60 Yetenek Gücü + %80 ek Saldırı Gücü) ila 200–700 (seviyeye göre) (+%90 Yetenek Gücü + %125 ek Saldırı Gücü) Büyü Hasarı verirsin.\n\nAsgari Yoğunlaşma Süresi: 0,25 saniye"
   },
   {
    "id": "breadandbutter",
@@ -9543,7 +9558,8 @@
    "effect": "Ultini kullanınca kısa süre hasar almazsın.",
    "tags": [
     "ult"
-   ]
+   ],
+   "gameText": "Ultini kullandığında 2 saniyeliğine hasar görmez hale gelirsin (8 sn. bekleme süresi)."
   },
   {
    "id": "celestialbody",
@@ -9554,7 +9570,8 @@
    "effect": "Çok fazla can kazanırsın ama verdiğin hasar azalır.",
    "tags": [
     "health"
-   ]
+   ],
+   "gameText": "1500 Can kazanırsın ama verdiğin hasar %10 azalır."
   },
   {
    "id": "cerberus",
@@ -9590,7 +9607,8 @@
    "tags": [
     "sustain",
     "health"
-   ]
+   ],
+   "gameText": "İyileştirmen ve can yenileme etkilerinin %70 kadarını büyü hasarı olarak en yakınındaki rakip şampiyona verirsin."
   },
   {
    "id": "clowncollege",
@@ -9622,11 +9640,12 @@
    "nameEn": "Courage of the Colossus",
    "rarity": "prismatic",
    "live": true,
-   "effect": "Bir rakibi sabitleyince ya da yere bağlayınca kalkan kazanırsın.",
+   "effect": "Bir rakibi sabitleyince kalkan kazanırsın.",
    "tags": [
     "cc",
     "health"
-   ]
+   ],
+   "gameText": "Bir rakip şampiyonu hareketsiz bıraktıktan veya yere sapladıktan sonra 150–450 (seviyeye göre) (+%4 azami can) Kalkan kazanırsın."
   },
   {
    "id": "crimsoncobalt",
@@ -9650,7 +9669,8 @@
    "tags": [
     "support",
     "crit"
-   ]
+   ],
+   "gameText": "İyileştirme ve kalkanların kritik vuruş yaparak %40 artabilir. Ayrıca %25 Kritik Vuruş İhtimali kazanırsın."
   },
   {
    "id": "criticalmissile",
@@ -9674,7 +9694,8 @@
    "tags": [
     "crit",
     "as"
-   ]
+   ],
+   "gameText": "Normal saldırıların kritik vuruş halinde en fazla 10 yük olacak şekilde %6 Saldırı Hızı biriktirir.\n\n%25 Kritik Vuruş İhtimali kazanırsın."
   },
   {
    "id": "critncast",
@@ -9698,7 +9719,8 @@
    "tags": [
     "cc",
     "aoe"
-   ]
+   ],
+   "gameText": "Hareketsiz bıraktığın veya yere sapladığın şampiyonların üstüne bir göktaşı çağırırsın. Göktaşı 1 saniyenin ardından düşerek yakındaki rakiplere 50–150 (seviyeye göre) (+%40 Yetenek Gücü + %4 azami can) Büyü Hasarı verir.\nBu etkinin hedef başına her bir yetenek kullanımı için 6 saniyelik bir bekleme süresi vardır."
   },
   {
    "id": "dashing",
@@ -9710,7 +9732,8 @@
    "tags": [
     "dash",
     "haste"
-   ]
+   ],
+   "gameText": "Atılma, zıplama, yer değiştirme ve ışınlanma yeteneklerin 175 Yetenek Hızı kazanır."
   },
   {
    "id": "dawnbringersresolve",
@@ -9722,7 +9745,8 @@
    "tags": [
     "sustain",
     "health"
-   ]
+   ],
+   "gameText": "Canın %50 değerinin altına düştüğünde 3 saniye boyunca azami canının %35 kadarını yenilersin.\nBu etki katledilme halinde veya 45 saniyede bir yenilenir."
   },
   {
    "id": "deft",
@@ -9733,7 +9757,8 @@
    "effect": "Saldırı Hızın artar.",
    "tags": [
     "as"
-   ]
+   ],
+   "gameText": "%60 Saldırı Hızı kazanırsın."
   },
   {
    "id": "demonsdance",
@@ -9780,7 +9805,8 @@
    "effect": "Takımında her turun ilk ölümü büyük bir patlamayla gerçek hasar verir.",
    "tags": [
     "death"
-   ]
+   ],
+   "gameText": "Katledildiğinde patlayarak yakınındaki rakiplere hedefin azami canının %20 kadarına eşdeğer miktarda gerçek hasar verirsin."
   },
   {
    "id": "divineintervention",
@@ -9792,7 +9818,8 @@
    "tags": [
     "support",
     "autocast"
-   ]
+   ],
+   "gameText": "Her 35 saniyede bir otomatik olarak üstüne yavaşça inen koruyucu bir yıldız gönderirsin. Yıldız düştüğünde sen ve yakınındaki takım arkadaşların 2,5 saniyeliğine hasar görmez hale gelirsiniz."
   },
   {
    "id": "donation",
@@ -9803,7 +9830,8 @@
    "effect": "Hemen bir miktar altın kazanırsın. Hepsi bu.",
    "tags": [
     "econ"
-   ]
+   ],
+   "gameText": "1750 Altın alırsın. Koy cebine!"
   },
   {
    "id": "dontblink",
@@ -9814,7 +9842,8 @@
    "effect": "Rakipten ne kadar hızlıysan o kadar fazla hasar verirsin.",
    "tags": [
     "mobility"
-   ]
+   ],
+   "gameText": "Hedefine kıyasla sahip olduğun her fazladan 10 Hareket Hızı başına %1 İlave Hasar kazanırsın."
   },
   {
    "id": "dontchangethechannel",
@@ -9826,7 +9855,8 @@
    "tags": [
     "channel",
     "health"
-   ]
+   ],
+   "gameText": "Yoğunlaşırken her saniye 50–200 (seviyeye göre) (+%50 Saldırı Gücü + %25 Yetenek Gücü + %10 ek can) Kalkan kazanırsın. Kalkan, yoğunlaşmadığın zaman azalarak kaybolur."
   },
   {
    "id": "doom",
@@ -9860,7 +9890,8 @@
    "tags": [
     "crit",
     "onhit"
-   ]
+   ],
+   "gameText": "Kritik vuruşların isabet etkilerini bir kez daha uygular.\n\n%25 Kritik Vuruş İhtimali kazanırsın."
   },
   {
    "id": "doubletime",
@@ -9884,7 +9915,8 @@
     "tomelee",
     "ad",
     "as"
-   ]
+   ],
+   "gameText": "Yakın dövüşçü olursun. %24 Saldırı Gücü, %24 Can, %20 Saldırı Hızı, %20 Can Çalma ve %20 Hareket Hızı kazanırsın. Bu nitelikler kaybettiğin saldırı menziline bağlı olarak artar."
   },
   {
    "id": "dropbear",
@@ -9919,7 +9951,8 @@
    "tags": [
     "as",
     "onhit"
-   ]
+   ],
+   "gameText": "Saldırdığında %40 Hasar veren ve %40 etkililikle isabet halinde etkilerini uygulayan bir atış gönderir.\n\n%10 Toplam Saldırı Hızı kazanırsın."
   },
   {
    "id": "earthwake",
@@ -9931,7 +9964,8 @@
    "tags": [
     "dash",
     "aoe"
-   ]
+   ],
+   "gameText": "Atılma, zıplama, yer değiştirme ve ışınlanma yeteneklerin arkalarında 1 saniye sonra patlayarak 90–250 (seviyeye göre) (+%60 Yetenek Gücü + %125 ek Saldırı Gücü) Fiziksel Hasar veren bir iz bırakır."
   },
   {
    "id": "echocast",
@@ -9939,7 +9973,7 @@
    "nameEn": "Echo Cast",
    "rarity": "prismatic",
    "live": true,
-   "effect": "Seçilen yeteneği kullandığında bir klonun aynı yeteneği imleç yönünde tekrar kullanır.",
+   "effect": "Kartta yazan yeteneği kullandığında bir klonun aynı yeteneği imleç yönünde tekrar kullanır.",
    "tags": [
     "haste",
     "ap"
@@ -9966,7 +10000,8 @@
    "tags": [
     "support",
     "summoner"
-   ]
+   ],
+   "gameText": "%15 İyileştirme ve Kalkan Gücü kazanırsın. Arş Hükümdarı'nın Güvencesi sihirdar büyüsünü kazanırsın.\n\nTetikte\nBir takım arkadaşına ışınlanıp konuma ulaştığında 3 saniyeliğine 100–250 (seviyeye göre) (+%100 Yetenek Gücü + %10 ek can) Kalkan verirsin."
   },
   {
    "id": "enchantingbutterflies",
@@ -9991,7 +10026,8 @@
     "autocast",
     "ad",
     "sustain"
-   ]
+   ],
+   "gameText": "Çatışma sırasında her 8 saniyede bir otomatik olarak fiziksel hasar veren dairesel bir balta savuruşu yaparsın. Dış kenardaki rakipler daha fazla hasar alır (100–400 (seviyeye göre) (+%40 Yetenek Gücü + %60 Saldırı Gücü)) ve seni eksik canının %18 kadarına eşdeğer miktarda iyileştirir. Dış kenarın isabet ettiği her rakip, bu yeteneğin bekleme süresini en az 3 saniye olacak şekilde %10 azaltır."
   },
   {
    "id": "enpassant",
@@ -9999,11 +10035,12 @@
    "nameEn": "En Passant",
    "rarity": "prismatic",
    "live": true,
-   "effect": "Rakiplerde zayıf noktalar belirir; vurunca maksimum cana göre gerçek hasar, iyileşme ve hız kazanırsın.",
+   "effect": "Rakiplerde zayıf noktalar belirir; vurunca azami cana göre gerçek hasar verir, iyileşir ve hız kazanırsın.",
    "tags": [
     "adaptive",
     "mobility"
-   ]
+   ],
+   "gameText": "Belli aralıklarla rakip şampiyonların zayıf noktalarını saptarsın. Zayıf noktalara saldırı veya yetenek isabet ettirmek azami canın %6 + yük başına %1,5 kadarına eşdeğer miktarda gerçek hasar verir, eksik canın 50–200 (seviyeye göre) + %5 kadarını yeniler ve 2 saniye içinde azalarak kaybolacak şekilde %50 + yük başına %5 İlave Hareket Hızı kazandırır."
   },
   {
    "id": "erosion",
@@ -10011,10 +10048,11 @@
    "nameEn": "Erosion",
    "rarity": "silver",
    "live": true,
-   "effect": "Rakiplere verdiğin hasar zırh ve Büyü Direncini birikerek azaltır.",
+   "effect": "Rakiplere verdiğin hasar Zırhı ve Büyü Direncini birikerek azaltır.",
    "tags": [
     "adaptive"
-   ]
+   ],
+   "gameText": "Hasar verdiğin rakiplerinin zırhını ve büyü direncini 4 saniyeliğine %1,5 eksiltirsin. Bu etki en fazla 20 defa birikerek %30,01 eksiltme uygular."
   },
   {
    "id": "escapade",
@@ -10022,10 +10060,11 @@
    "nameEn": "escAPADe",
    "rarity": "silver",
    "live": true,
-   "effect": "Yetenek Gücün bonus Saldırı Gücüne dönüşür; ayrıca ek Saldırı Gücü kazanırsın.",
+   "effect": "Yetenek Gücün ek Saldırı Gücüne dönüşür; ayrıca ek Saldırı Gücü kazanırsın.",
    "tags": [
     "ad"
-   ]
+   ],
+   "gameText": "Yetenek gücün ilave saldırı gücüne dönüşür ve %15 Saldırı Gücü Saldırı Gücü kazanırsın.\n\nHer bir yetenek gücü başına 0,6 Saldırı Gücüne dönüşür."
   },
   {
    "id": "escapeplan",
@@ -10037,7 +10076,8 @@
    "tags": [
     "health",
     "mobility"
-   ]
+   ],
+   "gameText": "Canın %35 değerine indiğinde %65 azami can Kalkan, %150 Hareket Hızı ve boyut küçültme etkisi kazanırsın. Bu etkilerin tamamı zamanla azalarak kaybolur (75 sn. bekleme süresi)."
   },
   {
    "id": "etherealweapon",
@@ -10049,7 +10089,8 @@
    "tags": [
     "onhit",
     "haste"
-   ]
+   ],
+   "gameText": "Yetenekler isabet halinde etkilerini uygular (hedef başına 1 saniye bekleme süresi)."
   },
   {
    "id": "eureka",
@@ -10061,7 +10102,8 @@
    "tags": [
     "ap",
     "haste"
-   ]
+   ],
+   "gameText": "%30 Yetenek Gücü Yetenek Hızı kazanırsın."
   },
   {
    "id": "executioner",
@@ -10108,7 +10150,8 @@
    "tags": [
     "ult",
     "cc"
-   ]
+   ],
+   "gameText": "Ultinle hasar vermek rakipleri 2 saniyeliğine zararsız yaratıklara dönüştürür (15 saniye bekleme süresi)."
   },
   {
    "id": "finalcitytransit",
@@ -10132,7 +10175,8 @@
     "ult",
     "health",
     "sustain"
-   ]
+   ],
+   "gameText": "Ultini kullandıktan sonra 10 saniye boyunca azami canının %50 kadarına eşdeğer miktarda kalkan, %20 Mutlak Sömürü ve %30 İlave Hareket Hızı kazanırsın (20 sn. bekleme süresi)."
   },
   {
    "id": "firebrand",
@@ -10145,7 +10189,8 @@
     "as",
     "burn",
     "onhit"
-   ]
+   ],
+   "gameText": "Saldırıların 5 saniye boyunca azami canın %0,4 kadarına eşdeğer miktarda büyü hasarı veren bir yakma etkisi uygular. Bu yakma etkisi sınırsız kez birikebilir."
   },
   {
    "id": "firefox",
@@ -10157,7 +10202,8 @@
    "tags": [
     "autocast",
     "mobility"
-   ]
+   ],
+   "gameText": "Otomatik Kullanma: %25 Hareket Hızı kazanır ve her 7 saniyede bir etrafında dönen üç alev oluşturursun. Bu alevler menzili içindeki en yakındaki görünür rakibi hedef alır ve 45–200 (seviyeye göre) (+%40 Yetenek Gücü + %25 ek Saldırı Gücü) Değişken Hasar verir. İlkinden sonraki isabetler %30 Hasar verir."
   },
   {
    "id": "firstaidkit",
@@ -10165,10 +10211,11 @@
    "nameEn": "First-Aid Kit",
    "rarity": "silver",
    "live": true,
-   "effect": "İyileştirme ve kalkan gücün artar.",
+   "effect": "İyileştirme ve Kalkan Gücün artar.",
    "tags": [
     "support"
-   ]
+   ],
+   "gameText": "%20 İyileştirme ve Kalkan Gücü kazanırsın."
   },
   {
    "id": "flash2",
@@ -10180,7 +10227,8 @@
    "tags": [
     "summoner",
     "mobility"
-   ]
+   ],
+   "gameText": "İkinci bir Sıçra büyüsü ve 70 Sihirdar Büyüsü Hızı kazanırsın."
   },
   {
    "id": "flashbang",
@@ -10203,7 +10251,8 @@
    "tags": [
     "summoner",
     "mobility"
-   ]
+   ],
+   "gameText": "Sıçra'nın 3 yükü olur. 120 saniyenin ardından tüm yükler yenilenir."
   },
   {
    "id": "flowofspirit",
@@ -10225,7 +10274,8 @@
    "effect": "Eşyalarından ve eklentilerinden gelen hasar artar.",
    "tags": [
     "item"
-   ]
+   ],
+   "gameText": "Eşya ve eklenti hasarın %45 artar."
   },
   {
    "id": "fortified",
@@ -10237,7 +10287,8 @@
    "tags": [
     "resist",
     "health"
-   ]
+   ],
+   "gameText": "20 Zırh kazanırsın, ardından ilave zırhın %25 artar."
   },
   {
    "id": "frombeginningtoend",
@@ -10249,7 +10300,8 @@
    "tags": [
     "poke",
     "execute"
-   ]
+   ],
+   "gameText": "İlk Vuruş ve Kara Hasat anahtar rünlerini kazanırsın.\nİlk Vuruş: Şampiyonlarla çatışma başlattığında 3 saniyeliğine %10 İlave Hasar verirsin ve verdiğin hasara bağlı olarak altın kazanırsın.\nKara Hasat: Düşük cana sahip şampiyonlara hasar vermek değişken hasar uygular ve hedeften bir ruh hasat eder."
   },
   {
    "id": "fromdowntown",
@@ -10261,7 +10313,8 @@
    "tags": [
     "poke",
     "skillshot"
-   ]
+   ],
+   "gameText": "Bam! Bam! Tam on ikiden!"
   },
   {
    "id": "frostwraith",
@@ -10292,11 +10345,12 @@
    "nameEn": "Get Excited!",
    "rarity": "gold",
    "live": true,
-   "effect": "Katılımda birkaç saniye hareket ve Saldırı Hızı kazanırsın.",
+   "effect": "Katılımda birkaç saniye Hareket Hızı ve Saldırı Hızı kazanırsın.",
    "tags": [
     "as",
     "mobility"
-   ]
+   ],
+   "gameText": "Bir rakibi alt ettiğinde 4 saniyeliğine %100 Hareket Hızı ve %15 Saldırı Hızı kazanırsın."
   },
   {
    "id": "getjinxed",
@@ -10320,7 +10374,8 @@
    "tags": [
     "small",
     "mobility"
-   ]
+   ],
+   "gameText": "Boyutun küçülür, %20 Hareket Hızı kazanırsın ve şampiyonlara aranızdaki boyut farkına bağlı olarak %10 ila %30 İlave Hasar verirsin."
   },
   {
    "id": "giftofthedrowned",
@@ -10332,7 +10387,8 @@
    "tags": [
     "ad",
     "execute"
-   ]
+   ],
+   "gameText": "İlave can zırh deşmeye dönüştürülür.\n(100 Can, 5 Zırh Deşmeye)\n\n10–25 (seviyeye göre) Zırh Deşme kazanırsın."
   },
   {
    "id": "glasscannon",
@@ -10340,7 +10396,7 @@
    "nameEn": "Glass Cannon",
    "rarity": "prismatic",
    "live": true,
-   "effect": "Maksimum canın azalır ama hasarının bir kısmı gerçek hasar olur.",
+   "effect": "Azami canın azalır ama hasarının bir kısmı gerçek hasar olur.",
    "tags": [
     "adaptive",
     "selfdmg"
@@ -10356,7 +10412,8 @@
    "tags": [
     "econ",
     "mobility"
-   ]
+   ],
+   "gameText": "Bir şampiyona saldırı veya yeteneklerle hasar vermek ona fazladan 50–150 (seviyeye göre) (+%20 Yetenek Gücü + %40 ek Saldırı Gücü) Büyü Hasarı verir ve sana 30 Altın ile 1,5 saniyeliğine %25 Hareket Hızı kazandırır (şampiyon başına 30 sn. bekleme süresi)."
   },
   {
    "id": "goliath",
@@ -10369,7 +10426,8 @@
     "adaptive",
     "health",
     "big"
-   ]
+   ],
+   "gameText": "Boyutunu büyüterek %35 Can ve %15 Değişken Kuvvet kazanırsın."
   },
   {
    "id": "goredrink",
@@ -10380,7 +10438,8 @@
    "effect": "Mutlak Sömürü kazanırsın.",
    "tags": [
     "sustain"
-   ]
+   ],
+   "gameText": "%15 Mutlak Sömürü kazanırsın."
   },
   {
    "id": "grouphug",
@@ -10405,7 +10464,8 @@
     "cc",
     "big",
     "health"
-   ]
+   ],
+   "gameText": "Büyüme Çağı sihirdar büyüsünü kazanırsın.\n\nBüyüme Çağı aniden boyutunu arttırır, yakındaki rakipleri 1 saniyeliğine havaya savurur ve 7 saniyeliğine 300 (+%20 azami can) Azami Can kazandırır."
   },
   {
    "id": "guiltypleasure",
@@ -10428,7 +10488,8 @@
    "effect": "Değişken Kuvvet kazanırsın; yakındaki dost minyonlar büyük ölçüde güçlenir.",
    "tags": [
     "adaptive"
-   ]
+   ],
+   "gameText": "%25 Değişken Kuvvet kazanırsın. Yakındaki dost minyonlar büyük ölçüde güçlenir."
   },
   {
    "id": "handsoffthetalent",
@@ -10440,7 +10501,8 @@
    "tags": [
     "ranged",
     "onhit"
-   ]
+   ],
+   "gameText": "Azami saldırı menzilinin %75 kadarından daha uzak bir mesafeden yapılan saldırılar isabet halinde %22 ek Saldırı Gücü + %20 Yetenek Gücü İlave Fiziksel Hasar verir."
   },
   {
    "id": "heavy",
@@ -10459,11 +10521,12 @@
    "nameEn": "Heavy Hitter",
    "rarity": "silver",
    "live": true,
-   "effect": "Saldırıların maksimum canına bağlı ilave fiziksel hasar verir.",
+   "effect": "Saldırıların azami canına bağlı ilave fiziksel hasar verir.",
    "tags": [
     "health",
     "onhit"
-   ]
+   ],
+   "gameText": "Saldırıların fazladan %3,5 azami can Fiziksel Hasar verir."
   },
   {
    "id": "heavyisthecrown",
@@ -10476,7 +10539,8 @@
     "adaptive",
     "as",
     "stack"
-   ]
+   ],
+   "gameText": "10 Saldırı Gücü ve 25 Yetenek Gücü kazanırsın. Ayrıca ilave saldırı gücü, ilave yetenek gücü ve toplam saldırı hızı değerlerin %10 artar. Çatışmadayken toplam hareket hızın %5 azalır.\n\nBir rakibi alt etmek sana bir Külfet yükü kazandırarak ilave saldırı gücü, ilave yetenek gücü ve toplam saldırı hızı değerlerini %5 arttırır. Ayrıca hareket hızı değerini en az %50'ye düşürecek şekilde yük başına %2,5 azaltır.\n\nKatledildiğinde yüklerinin %50 kadarını kaybedersin.\n\nSen istedin bunu..."
   },
   {
    "id": "hellbent",
@@ -10488,7 +10552,8 @@
    "tags": [
     "stack",
     "death"
-   ]
+   ],
+   "gameText": "Rakip şampiyonlara saldırı veya yetenek isabet ettirdiğinde 6 saniye boyunca bir Dirilme Gücü yükü kazanırsın (azami: 10). Azami yükte Cehennem Gazabı etkinleşir.\n\nCehennem Gazabı: Katledildiğinde 4 saniye içinde %35–%75 (seviyeye göre) Azami Can ile dirilirsin. Sonrasında 15 saniyeliğine 25–200 (seviyeye göre) Değişken Kuvvet, rakip şampiyonlara doğru ilerlerken %20–%40 (seviyeye göre) Hareket Hızı ve %15–%30 (seviyeye göre) Mutlak Sömürü kazanırsın.\n\nBunun 90 saniye bekleme süresi vardır."
   },
   {
    "id": "hextechsoul",
@@ -10500,7 +10565,8 @@
    "tags": [
     "aoe",
     "cc"
-   ]
+   ],
+   "gameText": "Belirli aralıklarla bir sonraki hasar veren yeteneğin veya saldırın bir yıldırım tetikler. Yıldırım rakipler arasında sekerek hasar verir ve yavaşlatır."
   },
   {
    "id": "hideonbush",
@@ -10519,7 +10585,7 @@
    "nameEn": "High Roller",
    "rarity": "prismatic",
    "live": false,
-   "effect": "Yakında ölen rakipler istatistik örsü düşürebilir.",
+   "effect": "Yakında ölen rakipler Nitelik Örsü düşürebilir.",
    "tags": [
     "econ"
    ]
@@ -10546,7 +10612,8 @@
    "tags": [
     "snowball",
     "mobility"
-   ]
+   ],
+   "gameText": "Kartopu 100 Yetenek Hızı kazanır.\n\nKartopu ile atıldığında 1,5 saniyeliğine hasar görmez hale gelirsin.\n\nSende yoksa bir Kartopu kazanırsın."
   },
   {
    "id": "homeguard",
@@ -10557,7 +10624,8 @@
    "effect": "Çok yüksek Hareket Hızı kazanırsın; hasar alınca birkaç saniye kaybolur.",
    "tags": [
     "mobility"
-   ]
+   ],
+   "gameText": "%100 Hareket Hızı kazanırsın. Bu ilave hasar aldıktan sonraki 6 saniye boyunca devre dışı kalır."
   },
   {
    "id": "icathiasfall",
@@ -10565,12 +10633,13 @@
    "nameEn": "Icathia's Fall",
    "rarity": "prismatic",
    "live": true,
-   "effect": "Bami’nin Alevi kazanırsın. GÖREV: Günateşi Kalkanı ve Donuk Işıltı’ya sahip ol; ÖDÜL: ikisi Hiçlik Alevine dönüşür.",
+   "effect": "Bami’nin Alevi kazanırsın. GÖREV: Günateşi Kalkanı ve Donuk Işıltı’ya sahip ol. ÖDÜL: ikisi Hiçlik Alevine dönüşür.",
    "tags": [
     "item",
     "health",
     "burn"
-   ]
+   ],
+   "gameText": "Anında: Bami'nin Alevi kazanırsın.\n\nKoşul: Günateşi Kalkanı ve Donuk Işıltı'ya sahip ol.\n\nÖdül: Günateşi Kalkanı ve Donuk Işıltı birleşerek Hiçlik Ateşi'ne dönüşür."
   },
   {
    "id": "icecold",
@@ -10581,7 +10650,8 @@
    "effect": "Yavaşlatmaların rakibi fazladan yavaşlatır.",
    "tags": [
     "cc"
-   ]
+   ],
+   "gameText": "Uyguladığın yavaşlatma etkileri, hedefinin hareket hızını fazladan 75 azaltır."
   },
   {
    "id": "impassable",
@@ -10594,7 +10664,8 @@
     "cc",
     "health",
     "resist"
-   ]
+   ],
+   "gameText": "Artçı Şok ve Buzul Takviyesi anahtar rünlerini kazanırsın.\nArtçı Şok: Rakip bir şampiyonu hareketsiz bıraktıktan sonra savunman artar ve ardından etrafındaki rakiplere anlık büyü hasarı verirsin.Buzul Takviyesi: Bir rakip şampiyonu hareketsiz bırakmak yakındaki rakipleri yavaşlatan ve onların takım arkadaşlarına verdiği hasarı azaltan 3 buzul ışın ortaya çıkarır."
   },
   {
    "id": "infernalconduit",
@@ -10607,7 +10678,8 @@
     "burn",
     "haste",
     "ap"
-   ]
+   ],
+   "gameText": "Yeteneklerin sınırsız kez birikebilen bir yakma etkisi uygular. Bu etki 3 saniye boyunca her saniye 2–20 (seviyeye göre) (+%1,2 Yetenek Gücü + %2,8 ek Saldırı Gücü) Büyü Hasarı verir.\n\nTüm yakma etkilerin, rakip şampiyonlara hasar verdiklerinde temel yeteneklerinin bekleme sürelerini 0,08 saniye azaltır."
   },
   {
    "id": "infernalsoul",
@@ -10619,7 +10691,8 @@
    "tags": [
     "adaptive",
     "aoe"
-   ]
+   ],
+   "gameText": "Yeteneklerin veya saldırılarından isabet alan rakiplere ilave hasar vermeni sağlayan Alev Ruhu'nu kazanırsın."
   },
   {
    "id": "infiniterecursion",
@@ -10638,10 +10711,11 @@
    "nameEn": "It's Critical",
    "rarity": "gold",
    "live": true,
-   "effect": "Kritik vuruş şansı kazanırsın.",
+   "effect": "Kritik Vuruş İhtimali kazanırsın.",
    "tags": [
     "crit"
-   ]
+   ],
+   "gameText": "%50 Kritik Vuruş İhtimali kazanırsın."
   },
   {
    "id": "itsgotime",
@@ -10664,7 +10738,8 @@
    "tags": [
     "ult",
     "execute"
-   ]
+   ],
+   "gameText": "Ultini kullandıktan sonra bütün rakipleri işaretler ve onlara verdiğin hasarın %40 kadarını biriktirirsin. 5 saniyenin ardından biriken hasarı tetiklersin (8 sn. bekleme süresi)."
   },
   {
    "id": "jeweledbracelet",
@@ -10687,7 +10762,8 @@
    "tags": [
     "ap",
     "crit"
-   ]
+   ],
+   "gameText": "Yetenekler kritik vuruş yaparak %45 daha fazla hasar verebilir.\n\n%25 (+her 100 Yetenek Gücü için %4,5) Kritik Vuruş İhtimali kazanırsın."
   },
   {
    "id": "juiced",
@@ -10724,7 +10800,8 @@
    "tags": [
     "execute",
     "mobility"
-   ]
+   ],
+   "gameText": "Canı %40 değerinin altındaki rakiplere doğru ilerlerken %60 Hareket Hızı kazanırsın."
   },
   {
    "id": "kingme",
@@ -10736,7 +10813,8 @@
    "tags": [
     "econ",
     "mobility"
-   ]
+   ],
+   "gameText": "Bir efsanevi eşya aldıktan sonra rakip tarafındaki geçidi ilk kez kullandığında Kral olarak bu eşyayı geliştirir ve rasgele bir prizmatik eklenti elde edersin."
   },
   {
    "id": "legday",
@@ -10744,10 +10822,11 @@
    "nameEn": "Leg Day",
    "rarity": "silver",
    "live": true,
-   "effect": "Hareket hızı ve yavaşlatma direnci kazanırsın.",
+   "effect": "Hareket Hızı ve yavaşlatma direnci kazanırsın.",
    "tags": [
     "mobility"
-   ]
+   ],
+   "gameText": "50 Hareket Hızı ve %50 Yavaşlatma Direnci kazanırsın."
   },
   {
    "id": "lichbrain",
@@ -10758,7 +10837,8 @@
    "effect": "Yetenek Gücü kazanırsın.",
    "tags": [
     "ap"
-   ]
+   ],
+   "gameText": "30 (+%4 ek can) Yetenek Gücü kazanırsın."
   },
   {
    "id": "lightemup",
@@ -10770,7 +10850,8 @@
    "tags": [
     "as",
     "onhit"
-   ]
+   ],
+   "gameText": "Her 4. saldırın 44–320 (seviyeye göre) (+%140 ek Saldırı Gücü + %76 Yetenek Gücü) Büyü Hasarı veren 4 atış gönderir."
   },
   {
    "id": "lightningstrikes",
@@ -10806,7 +10887,8 @@
    "tags": [
     "resist",
     "as"
-   ]
+   ],
+   "gameText": "600 Birim yakınındaki her rakip şampiyon başına %15 Saldırı Hızı, 10 Zırh ve 10 Büyü Direnci kazanırsın."
   },
   {
    "id": "madscientist",
@@ -10819,7 +10901,8 @@
     "econ",
     "health",
     "haste"
-   ]
+   ],
+   "gameText": "Her dirildiğinde büyüyerek %30 Değişken Kuvvet ve %20 Can ya da küçülerek 70 Yetenek Hızı ve %40 Hareket Hızı kazanırsın."
   },
   {
    "id": "magicmissile",
@@ -10827,11 +10910,12 @@
    "nameEn": "Magic Missile",
    "rarity": "gold",
    "live": true,
-   "effect": "Yetenekle hasar verdiğinde maksimum cana göre gerçek hasar veren füzeler çıkar.",
+   "effect": "Yetenekle hasar verdiğinde azami cana göre gerçek hasar veren füzeler çıkar.",
    "tags": [
     "ap",
     "poke"
-   ]
+   ],
+   "gameText": "Bir yetenekle hasar vermek isabet alan her rakibe 3 atış gönderir. Atışların her biri kat ettiği mesafeye bağlı olarak hedefin azami canının en fazla %1 kadarına eşdeğer miktarda gerçek hasar verir."
   },
   {
    "id": "marksmage",
@@ -10844,7 +10928,8 @@
     "ap",
     "as",
     "onhit"
-   ]
+   ],
+   "gameText": "Saldırıların fazladan %75 Yetenek Gücü Fiziksel Hasar verir."
   },
   {
    "id": "masterofduality",
@@ -10856,7 +10941,8 @@
    "tags": [
     "adaptive",
     "stack"
-   ]
+   ],
+   "gameText": "Saldırıların 6–18 (seviyeye göre) Yetenek Gücü, rakiplere hasar veren yeteneklerin de 3–9 (seviyeye göre) Saldırı Gücü kazandırır.\n\nBu ilaveler sınırsız kez birikebilir ve yenilenebilir ama 5 saniye boyunca varlığını korur."
   },
   {
    "id": "mercysstrike",
@@ -10880,7 +10966,8 @@
    "tags": [
     "adaptive",
     "health"
-   ]
+   ],
+   "gameText": "Bir kalkan kazandığında 3 saniyeliğine 40–100 (seviyeye göre) Değişken Kuvvet elde edersin (5 sn. bekleme süresi)."
   },
   {
    "id": "mindtomatter",
@@ -10888,7 +10975,7 @@
    "nameEn": "Mind to Matter",
    "rarity": "silver",
    "live": true,
-   "effect": "Manasının yarısı kadar maksimum can kazanırsın.",
+   "effect": "Mananın yarısı kadar azami can kazanırsın.",
    "tags": [
     "mana",
     "health"
@@ -10903,7 +10990,8 @@
    "effect": "Çağırdığın yaratıkların boyutu, canı ve hasarı artar.",
    "tags": [
     "minion"
-   ]
+   ],
+   "gameText": "Çağırdığın birimlerin boyutu, canı ve hasarı %40 artar."
   },
   {
    "id": "moshmonster",
@@ -10927,7 +11015,8 @@
    "effect": "Dağ Ejderhası Ruhu: bir süre dövüş dışında kalınca kalkan kazanırsın.",
    "tags": [
     "health"
-   ]
+   ],
+   "gameText": "Kısa süreliğine çatışma dışı kaldığında sana kalkan sağlayan Dağ Ruhu'nu kazanırsın."
   },
   {
    "id": "multishot",
@@ -10935,7 +11024,7 @@
    "nameEn": "Multishot",
    "rarity": "prismatic",
    "live": true,
-   "effect": "GÖREV: seçilen yetenekle rakiplere vur. ÖDÜL: yetenek ek mermiler fırlatır.",
+   "effect": "GÖREV: kartta yazan yetenekle rakiplere vur. ÖDÜL: yetenek ek mermiler fırlatır.",
    "tags": [
     "skillshot",
     "poke"
@@ -10951,7 +11040,8 @@
    "tags": [
     "resist",
     "health"
-   ]
+   ],
+   "gameText": "20 Büyü Direnci kazanırsın, ardından ilave büyü direncin %25 artar."
   },
   {
    "id": "mysticpunch",
@@ -10964,7 +11054,8 @@
     "onhit",
     "as",
     "haste"
-   ]
+   ],
+   "gameText": "Hedefe isabet halinde yeteneklerin bekleme sürelerini 1,25 saniye azaltır."
   },
   {
    "id": "natureishealing",
@@ -10975,7 +11066,8 @@
    "effect": "Çalılığa girince yüksek miktarda can yenilersin.",
    "tags": [
     "sustain"
-   ]
+   ],
+   "gameText": "Çalı içine girmek 40–300 (seviyeye göre) + eksik canının %15 kadarını yeniler. Her çalı için 20 saniye bekleme süresi vardır."
   },
   {
    "id": "nightstalking",
@@ -10987,7 +11079,8 @@
    "tags": [
     "execute",
     "mobility"
-   ]
+   ],
+   "gameText": "Son 3 saniye içinde hasar verdiğin bir rakip şampiyonu alt ettiğinde 1,5 saniyeliğine %40 Hareket Hızı kazanırsın ve görünmez olursun."
   },
   {
    "id": "nomananoproblem",
@@ -10999,7 +11092,8 @@
    "tags": [
     "ap",
     "item"
-   ]
+   ],
+   "gameText": "Eşyaların sağladığı mana, yetenek gücüne dönüştürülür.\n(10 Mana 1 Yetenek Gücüne)\n\nToplam yetenek gücünü %15 arttırır."
   },
   {
    "id": "oceansoul",
@@ -11011,7 +11105,8 @@
    "tags": [
     "sustain",
     "mana"
-   ]
+   ],
+   "gameText": "Rakiplere hasar verdikten sonra yüksek miktarda can ve mana yenilenmesi sağlayan Okyanus Ruhu'nu kazanırsın."
   },
   {
    "id": "okboomerang",
@@ -11022,7 +11117,8 @@
    "effect": "Otomatik: belirli aralıklarla yakındaki bir rakibe bumerang fırlatırsın.",
    "tags": [
     "autocast"
-   ]
+   ],
+   "gameText": "Her 7 saniyede bir yakınındaki bir rakibe otomatik olarak bumerang göndererek isabet alan tüm rakiplere 40–200 (seviyeye göre) (+%30 ek Saldırı Gücü + %20 Yetenek Gücü) Değişken Hasar verirsin."
   },
   {
    "id": "ominouspact",
@@ -11035,7 +11131,8 @@
     "ap",
     "selfdmg",
     "sustain"
-   ]
+   ],
+   "gameText": "Eksik canına bağlı olarak 75–150 (seviyeye göre) Yetenek Gücü, %50 Hareket Hızı ve %20 Mutlak Sömürü kazanırsın. Yetenek kullanmak mevcut canını %5 azaltır.\n\nAzami ilaveleri %30 Cana sahip olduğunda sağlar."
   },
   {
    "id": "omnisoul",
@@ -11046,7 +11143,8 @@
    "effect": "Rastgele ejderha ruhları kazanırsın.",
    "tags": [
     "econ"
-   ]
+   ],
+   "gameText": "3 rasgele ejder ruhu kazanırsın."
   },
   {
    "id": "onehitwonder",
@@ -11066,7 +11164,7 @@
    "nameEn": "Orbital Laser",
    "rarity": "prismatic",
    "live": false,
-   "effect": "Yeni büyü: gecikmeyle maksimum cana göre gerçek hasar veren bir lazer indirirsin.",
+   "effect": "Yeni büyü: gecikmeyle azami cana göre gerçek hasar veren bir lazer indirirsin.",
    "tags": [
     "summoner",
     "aoe"
@@ -11089,11 +11187,12 @@
    "nameEn": "Outlaw's Grit",
    "rarity": "gold",
    "live": true,
-   "effect": "Atılma, sıçrama veya ışınlanmadan sonra zırh ve Büyü Direnci kazanırsın.",
+   "effect": "Atılma, sıçrama veya ışınlanmadan sonra Zırh ve Büyü Direnci kazanırsın.",
    "tags": [
     "dash",
     "resist"
-   ]
+   ],
+   "gameText": "Atılma, yer değiştirme ve ışınlanma yetenekleri kullandıktan sonra 12 Zırh ve Büyü Direnci kazanırsın. Bu etki en fazla 5 defa birikerek 60 sağlayabilir.\nHer 15 saniyede bir sıfırlanır."
   },
   {
    "id": "overextender",
@@ -11104,7 +11203,8 @@
    "effect": "Üsse dönünce Topatar’a binersin; menzili, hızı ve hasarı çok artar.",
    "tags": [
     "mobility"
-   ]
+   ],
+   "gameText": "Topatar'ının menzili, seyahat hızı ve hasarı önemli ölçüde arttı. Topatar'ına girmek için üsse dön."
   },
   {
    "id": "overflow",
@@ -11112,7 +11212,7 @@
    "nameEn": "Overflow",
    "rarity": "gold",
    "live": true,
-   "effect": "Mana maliyetlerin ikiye katlanır; iyileştirme, kalkan ve hasarın maksimum manana göre artar.",
+   "effect": "Mana maliyetlerin ikiye katlanır; iyileştirme, kalkan ve hasarın azami manana göre artar.",
    "tags": [
     "mana",
     "ap"
@@ -11124,7 +11224,7 @@
    "nameEn": "Overloaded",
    "rarity": "prismatic",
    "live": true,
-   "effect": "Başka bir yetenek kullanmak seçilen yeteneğin bekleme süresini sıfırlar.",
+   "effect": "Başka bir yetenek kullanmak kartta yazan yeteneğin bekleme süresini sıfırlar.",
    "tags": [
     "haste",
     "skillshot"
@@ -11139,7 +11239,8 @@
    "effect": "Tüm eklentilerin rastgele Prizmatik eklentilere dönüşür.",
    "tags": [
     "econ"
-   ]
+   ],
+   "gameText": "Eklentilerinin tamamı rasgele prizmatik eklentilere dönüşür."
   },
   {
    "id": "patontheback",
@@ -11176,7 +11277,8 @@
     "ap",
     "stack",
     "poke"
-   ]
+   ],
+   "gameText": "Yeteneklerle rakip şampiyonlara hasar verdiğinde kalıcı olarak 1 Yetenek Gücü kazanırsın.\n\nİkinci eklentin olarak seçilirse 40 Yetenek Gücü ile başlar."
   },
   {
    "id": "pinball",
@@ -11187,7 +11289,8 @@
    "effect": "Kartopun Yetenek Hızı ve gerçek hasar kazanır; duvardan sekince büyür.",
    "tags": [
     "snowball"
-   ]
+   ],
+   "gameText": "Kartopun 50 Yetenek Hızı kazanır, 100–500 (seviyeye göre) Gerçek Hasar verir ve duvarlardan sekebilir. Duvardan her sektiğinde boyutu %25 artar, hasarı %20 artar ve bekleme süresi %30 azalır."
   },
   {
    "id": "pincushion",
@@ -11195,7 +11298,7 @@
    "nameEn": "Pin Cushion",
    "rarity": "prismatic",
    "live": true,
-   "effect": "Seçilen yetenek sırasında saldırıların rakibe çivi saplar; çiviler hasar biriktirir, infaz eder ve hız verir.",
+   "effect": "Kartta yazan yetenek sırasında saldırıların rakibe çivi saplar; çiviler hasar biriktirir, infaz eder ve hız verir.",
    "tags": [
     "as",
     "execute"
@@ -11211,7 +11314,8 @@
    "tags": [
     "summoner",
     "mobility"
-   ]
+   ],
+   "gameText": "Öcü sihirdar büyüsünü kazanırsın.\n\nÖcü hem Bariyer hem de Hayalet büyülerini kullanır."
   },
   {
    "id": "porcupine",
@@ -11223,7 +11327,8 @@
    "tags": [
     "health",
     "aoe"
-   ]
+   ],
+   "gameText": "Şampiyonlardan hasar almak iğne patlaması biriktirir. Kritik noktaya ulaştığında iğneler patlayarak 75–200 (seviyeye göre) (+%125 ek Zırh + %125 ek Büyü Direnci) Fiziksel Hasar verir ve yakındaki rakipleri 2 saniyeliğine %30 yavaşlatır."
   },
   {
    "id": "poroblaster",
@@ -11265,7 +11370,7 @@
    "nameEn": "Pressure Cooker",
    "rarity": "gold",
    "live": true,
-   "effect": "Her saniye yakındaki rakiplere maksimum canına bağlı biriken yanma uygularsın.",
+   "effect": "Her saniye yakındaki rakiplere azami canına bağlı biriken yanma uygularsın.",
    "tags": [
     "health",
     "burn",
@@ -11283,7 +11388,8 @@
     "autocast",
     "cc",
     "mobility"
-   ]
+   ],
+   "gameText": "Her 35 saniyede bir otomatik olarak ışıltılı bir taç üstüne iner. Taç indiğinde Rakan'ın ultisini kazanırsın ve temas ettiğin rakipleri ayartırsın."
   },
   {
    "id": "proteinshake",
@@ -11291,12 +11397,13 @@
    "nameEn": "Protein Shake",
    "rarity": "prismatic",
    "live": true,
-   "effect": "Bonus zırh ve Büyü Direncine göre İyileştirme ve Kalkan Gücü kazanırsın.",
+   "effect": "Ek Zırh ve Büyü Direncine göre İyileştirme ve Kalkan Gücü kazanırsın.",
    "tags": [
     "resist",
     "support",
     "sustain"
-   ]
+   ],
+   "gameText": "İlave zırh ve büyü direncine bağlı olarak %25 (+%35 ek Zırh + %35 ek Büyü Direnci) İyileştirme ve Kalkan Gücü kazanırsın."
   },
   {
    "id": "puristcaster",
@@ -11308,7 +11415,8 @@
    "tags": [
     "haste",
     "ap"
-   ]
+   ],
+   "gameText": "Dönüştürme Oranı: %1 Saldırı Hızı başına 0,65 Yetenek Hızı"
   },
   {
    "id": "pursuitofhaste",
@@ -11316,7 +11424,7 @@
    "nameEn": "Pursuit of Haste",
    "rarity": "gold",
    "live": true,
-   "effect": "GÖREV: seçilen yetenekle rakiplere vur. ÖDÜL: o yetenek Yetenek Hızı kazanır.",
+   "effect": "GÖREV: kartta yazan yetenekle rakiplere vur. ÖDÜL: o yetenek Yetenek Hızı kazanır.",
    "tags": [
     "skillshot",
     "haste"
@@ -11328,7 +11436,7 @@
    "nameEn": "Pursuit of Power",
    "rarity": "gold",
    "live": true,
-   "effect": "GÖREV: Kartta yazan yetenekle rakip şampiyonlara belli sayıda isabet ettir. ÖDÜL: o yeteneğin hasarı kalıcı olarak artar.",
+   "effect": "GÖREV: kartta yazan yetenekle rakip şampiyonlara belli sayıda isabet ettir. ÖDÜL: o yeteneğin hasarı kalıcı olarak artar.",
    "tags": [
     "stack",
     "poke"
@@ -11353,7 +11461,7 @@
    "nameEn": "Quest: Urf's Champion",
    "rarity": "prismatic",
    "live": true,
-   "effect": "GÖREV: 18 katılım yap. ÖDÜL: Altın Spatula (dev istatistik paketi).",
+   "effect": "GÖREV: 18 katılım yap. ÖDÜL: Altın Spatula (dev nitelik paketi).",
    "tags": [
     "econ",
     "stack"
@@ -11365,7 +11473,7 @@
    "nameEn": "Quickstep",
    "rarity": "gold",
    "live": true,
-   "effect": "Seçilen yeteneği kullandığında imleç yönüne atılırsın.",
+   "effect": "Kartta yazan yeteneği kullandığında imleç yönüne atılırsın.",
    "tags": [
     "mobility",
     "dash"
@@ -11381,7 +11489,8 @@
    "tags": [
     "cc",
     "sustain"
-   ]
+   ],
+   "gameText": "Asgari İyileştirme: 75–300 (seviyeye göre) (+%5 Yetenek Gücü + %12 ek can)\n\nİyileşme, yeteneğin bekleme süresine bağlı olarak en fazla %50 olacak şekilde artar."
   },
   {
    "id": "recoil",
@@ -11404,7 +11513,8 @@
    "effect": "Yetenek Hızı kazanırsın.",
    "tags": [
     "haste"
-   ]
+   ],
+   "gameText": "60 Yetenek Hızı kazanırsın."
   },
   {
    "id": "rejuvenation",
@@ -11412,10 +11522,11 @@
    "nameEn": "Rejuvenation",
    "rarity": "gold",
    "live": true,
-   "effect": "Seçilen yeteneği kullandığında can yenilersin.",
+   "effect": "Kartta yazan yeteneği kullandığında can yenilersin.",
    "tags": [
     "sustain"
-   ]
+   ],
+   "gameText": "İyileşme miktarı 30–100 (seviyeye göre) (+%5 ek can + %15 Yetenek Gücü + %25 ek Saldırı Gücü) değerine eşdeğer olur, bekleme süresi daha uzun olan yeteneklerde artarak en fazla %50 olabilir."
   },
   {
    "id": "reload",
@@ -11471,11 +11582,12 @@
    "nameEn": "Rite of Ascension",
    "rarity": "prismatic",
    "live": true,
-   "effect": "Alınan şampiyonlar öz bırakır; öze saldırınca hız kazanır, temel yeteneklerin yenilenir.",
+   "effect": "Alınan şampiyonlar öz bırakır; öze saldırınca hız kazanırsın ve temel yeteneklerin yenilenir.",
    "tags": [
     "execute",
     "haste"
-   ]
+   ],
+   "gameText": "Bir şampiyona hasar verdikten sonraki 3 saniye içinde onu alt etmek, onun 8 saniyeliğine özünü geride bırakmasına neden olur. Bir öze saldırmak onu tüketir.\n\nBir öz tükettiğinde onun konumuna ışınlanırsın. Ayrıca hedef alınamaz ve durdurulamaz hale gelirsin, 2 saniye içinde azalarak kaybolacak şekilde %100 Hareket Hızı kazanırsın, eksik canına bağlı olarak 75–300 (seviyeye göre) (+%50 ek Saldırı Gücü + %25 Yetenek Gücü) ila 150–600 (seviyeye göre) (+%100 ek Saldırı Gücü + %50 Yetenek Gücü) Can yenilersin ve temel yeteneklerinin bekleme süreleri sıfırlanır.\n\nBugün, Yükseliş'in gücünü göreceksin! - Kumların İmparatoru, Azir"
   },
   {
    "id": "salvation",
@@ -11488,7 +11600,8 @@
     "health",
     "support",
     "cc"
-   ]
+   ],
+   "gameText": "Canını %50 değerinin altına düşürecek miktarda hasar aldığında bir şok dalgası yayılır. Bu dalga rakiplere 100–500 (seviyeye göre) (+%125 ek Saldırı Gücü + %75 Yetenek Gücü) Büyü Hasarı verip onları geri savurur ve isabet alan tüm takım arkadaşlarını 200–550 (seviyeye göre) (+%200 ek Saldırı Gücü + %120 Yetenek Gücü) Can iyileştirir."
   },
   {
    "id": "sapmagic",
@@ -11500,7 +11613,8 @@
    "tags": [
     "onhit",
     "sustain"
-   ]
+   ],
+   "gameText": "Her 20 saniyede bir sonraki saldırın isabet halinde 80–300 (seviyeye göre) (+%5 ek can) İlave Fiziksel Hasar verir ve 50–250 (seviyeye göre) (+%8 azami can) Can yeniler.\n\nBir yetenek kullanmak bu etkinin bekleme süresini 3 saniye azaltır."
   },
   {
    "id": "scopedweapons",
@@ -11530,7 +11644,7 @@
    "nameEn": "Scopiest Weapons",
    "rarity": "prismatic",
    "live": true,
-   "effect": "Saldırı menzilin artar.",
+   "effect": "Saldırı Menzilin artar.",
    "tags": [
     "ranged",
     "as"
@@ -11546,7 +11660,8 @@
    "tags": [
     "support",
     "poke"
-   ]
+   ],
+   "gameText": "Yeteneklerin rakipleri işaretler. İşaretli birimler takım arkadaşının bir sonraki saldırısından veya yeteneğinden fazladan 40–200 (seviyeye göre) Büyü Hasarı alır."
   },
   {
    "id": "selfdestruct",
@@ -11571,7 +11686,8 @@
    "tags": [
     "dash",
     "mobility"
-   ]
+   ],
+   "gameText": "Atılma, yer değiştirme ve ışınlanma yeteneği kullandıktan ya da gizlenme etkisinden çıktıktan sonra 2 saniyeliğine 300 Hareket Hızı kazanırsın."
   },
   {
    "id": "sharkbait",
@@ -11582,7 +11698,8 @@
    "effect": "Öldükten birkaç saniye sonra bir köpekbalığı yakınındaki tüm rakipleri ısırır; ölüyken hareket edip nişan alabilirsin.",
    "tags": [
     "death"
-   ]
+   ],
+   "gameText": "Katledildiğinde Köpekbalığı Yemi'ne dönüşürsün. Hareket etmek haricinde başka bir eylem gerçekleştiremezsin ve yakındaki rakipler %40 yavaşlar. Birkaç saniye sonra bir köpekbalığı ortaya çıkar, yakınındaki tüm rakipleri havaya savurur ve onları ısırarak 120–350 (seviyeye göre) + eksik canın %30 kadarına eşdeğer miktarda büyü hasarı verir."
   },
   {
    "id": "sharktempest",
@@ -11607,7 +11724,8 @@
     "haste",
     "small",
     "stack"
-   ]
+   ],
+   "gameText": "Alt etmeler boyutunu %4 küçülten ve 8 Yetenek Hızı ile %1 Hareket Hızı sağlayan yükler kazandırır.\n\nKatledildiğinde yüklerin %65 kadarını kaybedersin.\n------------------------------------------------------------"
   },
   {
    "id": "shrinkray",
@@ -11619,7 +11737,8 @@
    "tags": [
     "onhit",
     "as"
-   ]
+   ],
+   "gameText": "Saldırıların rakibinin hasarını 3 saniyeliğine %15 azaltır."
   },
   {
    "id": "siphon",
@@ -11627,7 +11746,7 @@
    "nameEn": "Siphon",
    "rarity": "silver",
    "live": true,
-   "effect": "Seçilen yetenekle şampiyonlara hasar verince iyileşirsin.",
+   "effect": "Kartta yazan yetenekle şampiyonlara hasar verince iyileşirsin.",
    "tags": [
     "sustain"
    ]
@@ -11643,7 +11762,8 @@
     "poke",
     "skillshot",
     "haste"
-   ]
+   ],
+   "gameText": "Bir rakibe uzaktan temel yetenek isabet ettirmek onun bekleme süresini %80 azaltır. Zamanla hasar veren yeteneklerin bekleme süresiyse %65 azalır.\n\nUzaktan İsabet - 600 birim mesafeden uzaktaki rakiplere hasar ver."
   },
   {
    "id": "slaparound",
@@ -11656,7 +11776,8 @@
     "cc",
     "adaptive",
     "stack"
-   ]
+   ],
+   "gameText": "Bir rakibi hareketsiz bıraktığında veya yere sapladığında birikecek şekilde 10 Değişken Kuvvet kazanırsın. Katledildiğinde yüklerin %50 kadarını kaybedersin."
   },
   {
    "id": "slimetime",
@@ -11669,7 +11790,8 @@
     "autocast",
     "aoe",
     "sustain"
-   ]
+   ],
+   "gameText": "Her 6 saniyede bir bedeninden otomatik olarak balçık fışkırır ve yakındaki rakiplere 40–80 (seviyeye göre) artı azami canın %3–%8 (seviyeye göre) (+her 100 Yetenek Gücü için %1,5 + her 100 ek Saldırı Gücü için %1,5) kadarına eşdeğer miktarda büyü hasarı verir. Bir şampiyona isabet ettirirsen yakınlarda bir pelte oluşturursun. Peltenin üstünden geçmek seni %6–%15 (seviyeye göre) Can iyileştirir. Bir rakip peltenin üstünden geçerse onu yok eder."
   },
   {
    "id": "slowcooker",
@@ -11677,7 +11799,7 @@
    "nameEn": "Slow Cooker",
    "rarity": "prismatic",
    "live": false,
-   "effect": "Her saniye yakındaki rakiplere maksimum canına bağlı sınırsız biriken yanma uygularsın.",
+   "effect": "Her saniye yakındaki rakiplere azami canına bağlı sınırsız biriken yanma uygularsın.",
    "tags": [
     "health",
     "burn",
@@ -11706,7 +11828,8 @@
    "tags": [
     "item",
     "mobility"
-   ]
+   ],
+   "gameText": "Süper bir ödül için aşağıdaki görevleri tamamla:"
   },
   {
    "id": "snowballroulette",
@@ -11740,7 +11863,8 @@
    "tags": [
     "snowball",
     "cc"
-   ]
+   ],
+   "gameText": "Kartopu 100 Yetenek Hızı kazanır. Yeteneği yeniden kullandığında %100 daha fazla hasar verir, hedefi havaya savurur, yakınındaki rakipleri ise geri savurursun."
   },
   {
    "id": "snowday",
@@ -11751,7 +11875,8 @@
    "effect": "Kartopu Yetenek Hızı ve ek büyü hasarı kazanır.",
    "tags": [
     "snowball"
-   ]
+   ],
+   "gameText": "Kartopu 100 Yetenek Hızı kazanır ve %100 daha fazla hasar verir."
   },
   {
    "id": "sonata",
@@ -11763,7 +11888,8 @@
    "tags": [
     "support",
     "autocast"
-   ]
+   ],
+   "gameText": "Her 10 saniyede bir otomatik olarak sırayla Koruma Aryası ve Sürat Şarkısı yeteneklerini kullanırsın.\n\nKoruma Aryası yakınındaki takım arkadaşlarını iyileştirir ve onlara geçici bir kalkan haresi kazandırır.\n\nSürat Şarkısı, ilave hareket hızı sağlayan geçici bir hare kazandırır."
   },
   {
    "id": "sonicboom",
@@ -11775,7 +11901,8 @@
    "tags": [
     "support",
     "cc"
-   ]
+   ],
+   "gameText": "Güçlendirdiğin, iyileştirdiğin veya kalkan sağladığın takım arkadaşının etrafındaki rakiplere 30–150 (seviyeye göre) Gerçek Hasar verirsin ve onları 2 saniyeliğine %30 yavaşlatırsın (2 sn. bekleme süresi)."
   },
   {
    "id": "souleater",
@@ -11783,7 +11910,7 @@
    "nameEn": "Soul Eater",
    "rarity": "gold",
    "live": true,
-   "effect": "Rakip şampiyonları hareketsiz bıraktıkça kalıcı azami can kazanırsın; ikinci eklentin olarak alırsan ek canla başlar.",
+   "effect": "Rakip şampiyonları hareketsiz bıraktıkça kalıcı azami can kazanırsın; ikinci eklentin olarak alırsan ek canla başlarsın.",
    "tags": [
     "cc",
     "health",
@@ -11800,7 +11927,8 @@
    "tags": [
     "crit",
     "sustain"
-   ]
+   ],
+   "gameText": "%25 Kritik Vuruş İhtimali kazanırsın ve kritik vuruşların %12 Can Çalma kazanır."
   },
   {
    "id": "soundbarrier",
@@ -11820,7 +11948,7 @@
    "nameEn": "Spell Split",
    "rarity": "prismatic",
    "live": true,
-   "effect": "Seçilen yeteneğin mermisi menzil sonunda ya da tekrar kullanılınca ikiye bölünür.",
+   "effect": "Kartta yazan yeteneğin mermisi menzil sonunda ya da tekrar kullanılınca ikiye bölünür.",
    "tags": [
     "skillshot",
     "poke"
@@ -11836,7 +11964,8 @@
    "tags": [
     "summoner",
     "mobility"
-   ]
+   ],
+   "gameText": "Bir sihirdar büyünü Kahraman Sallanışı'yla değiştirirsin.\n\nKahraman Sallanışı yüzey şekillerine tutunan bir kanca fırlatır. Kancayla sallanmak için büyüyü yeniden kullanabilirsin. Sallanma esnasında otomatik olarak en yakındaki rakibe saldırırsın. Bir rakip şampiyona çarpmak veya büyüyü yeniden kullanmak sallanmayı sonlandırır."
   },
   {
    "id": "spintowin",
@@ -11847,7 +11976,8 @@
    "effect": "Dönerek kullanılan yeteneklerin Yetenek Hızı ve ek hasar kazanır.",
    "tags": [
     "spin"
-   ]
+   ],
+   "gameText": "Dönme yeteneklerin 30 Yetenek Hızı kazanır ve %30 Hasar daha verir. Artış ultiler için %50 olur."
   },
   {
    "id": "spiritbomb",
@@ -11858,7 +11988,8 @@
    "effect": "Takım arkadaşlarını iyileştirip korudukça bir ruh bombası dolar; canı en düşük takım arkadaşına atılıp herkesi iyileştirir.",
    "tags": [
     "support"
-   ]
+   ],
+   "gameText": "İyileştirme ve kalkan etkileri bir Ruh Bombası biriktirir. Azami yüke ulaştığında Ruh Bombasını canı en düşük takım arkadaşına fırlatırsın. Bomba hedefine ulaştıktan sonra yakınındaki takım arkadaşlarını eksik canlarının %12 (+her 100 Yetenek Gücü için %2,5) kadarına eşdeğer miktarda iyileştirir ve onlara 2 saniyeliğine mevcut canlarının %15 (+her 100 Yetenek Gücü için %2) kadarına eşdeğer miktarda kalkan verir."
   },
   {
    "id": "spiritualpurification",
@@ -11882,7 +12013,8 @@
    "tags": [
     "cc",
     "autocast"
-   ]
+   ],
+   "gameText": "Ara sıra yakınındaki tüm rakip şampiyonları 4 saniye boyunca tutan yapışkan eller gönderirsin. El rakiplere yapıştığında bir sonraki saldırın onları sana doğru çekerek 50–150 (seviyeye göre) (+%15 ek can) Büyü Hasarı verir ve onları 0,25 saniyeliğine sersemletir. Çekilen her rakip için 2,5 saniyeliğine 100–300 (seviyeye göre) (+%70 ek Zırh + %70 ek Büyü Direnci) Kalkan kazanırsın.\n\nBunun 30 saniye bekleme süresi vardır."
   },
   {
    "id": "stackosaurusrex",
@@ -11893,7 +12025,8 @@
    "effect": "Yeteneklerden kazandığın kalıcı yükler daha fazla olur.",
    "tags": [
     "stack"
-   ]
+   ],
+   "gameText": "Yetenekler için kazandığın kalıcı yükler %100 artar!"
   },
   {
    "id": "stats",
@@ -11904,7 +12037,8 @@
    "effect": "İstatistik örsü kazanırsın.",
    "tags": [
     "econ"
-   ]
+   ],
+   "gameText": "2 nitelik örsü kazanırsın!"
   },
   {
    "id": "statsonstats",
@@ -11915,7 +12049,8 @@
    "effect": "İstatistik örsleri kazanırsın.",
    "tags": [
     "econ"
-   ]
+   ],
+   "gameText": "Altın ve prizmatik olma ihtimali daha yüksek 3 nitelik örsü kazanırsın!"
   },
   {
    "id": "statsonstatsonstats",
@@ -11923,10 +12058,11 @@
    "nameEn": "Stats on Stats on Stats!",
    "rarity": "prismatic",
    "live": true,
-   "effect": "Birkaç istatistik örsü kazanırsın.",
+   "effect": "Birkaç Nitelik Örsü kazanırsın.",
    "tags": [
     "econ"
-   ]
+   ],
+   "gameText": "Altın ve prizmatik olma ihtimali daha yüksek 4 nitelik örsü kazanırsın!\n\nBir sonraki eklenti seçiminde yuva başına fazladan bir yenileme hakkı kazanırsın."
   },
   {
    "id": "stayresolute",
@@ -11945,11 +12081,12 @@
    "nameEn": "Steadfaster Presence",
    "rarity": "gold",
    "live": true,
-   "effect": "Ek Zırh, Büyü Direnci ve Sıvışma kazanırsın; canın azalınca bu bonus artar.",
+   "effect": "Ek Zırh, Büyü Direnci ve Sıvışma kazanırsın; canın azalınca bunlar artar.",
    "tags": [
     "resist",
     "health"
-   ]
+   ],
+   "gameText": "%20 Sıvışma kazanırsın. İlave zırh ve büyü direncin %16 artar.\n\nAzami canın %40 değerinin altındayken bu etki güçlenerek %32 Zırh ile Büyü Direnci ve %40 Sıvışma sağlar."
   },
   {
    "id": "steelyourheart",
@@ -11962,7 +12099,8 @@
     "item",
     "health",
     "stack"
-   ]
+   ],
+   "gameText": "HEDEF: En az 300 yükü olan bir Çelikyürek'in olsun.\n\nÖDÜL: Çelikyürek yüklerin 3 katına çıkar."
   },
   {
    "id": "stillhere",
@@ -11974,7 +12112,8 @@
    "tags": [
     "as",
     "sustain"
-   ]
+   ],
+   "gameText": "Her %1 Eksik Can başına %2 Saldırı Hızı ve %0,35 Can Çalma kazanırsın."
   },
   {
    "id": "stuckinherewithme",
@@ -11982,12 +12121,13 @@
    "nameEn": "Stuck In Here With Me",
    "rarity": "prismatic",
    "live": true,
-   "effect": "Ultin yakındaki rakiplere alay uygular ve hasar azaltma verir; ulti Yetenek Hızı kazanırsın.",
+   "effect": "Ultin yakındaki rakiplere alay uygular ve hasar azaltma verir; Ulti Hızı kazanırsın.",
    "tags": [
     "ult",
     "cc",
     "health"
-   ]
+   ],
+   "gameText": "Ultini kullandıktan sonra 2 saniyeliğine %50 Hasar Azaltma kazanırsın. Sona erdiğinde rakipleri 2 saniyeliğine kışkırtırsın.\n\n30 Ulti Hızı kazanırsın."
   },
   {
    "id": "supportmain",
@@ -11995,7 +12135,7 @@
    "nameEn": "Support Main",
    "rarity": "silver",
    "live": false,
-   "effect": "GÖREV: Takım arkadaşlarını belli miktarda iyileştir. ÖDÜL: yaptığın tüm iyileştirmeler ardından zamanla iyileştirmeye devam eder.",
+   "effect": "GÖREV: takım arkadaşlarını belli miktarda iyileştir. ÖDÜL: yaptığın tüm iyileştirmeler ardından zamanla iyileştirmeye devam eder.",
    "tags": [
     "support"
    ]
@@ -12006,11 +12146,12 @@
    "nameEn": "Surge Field",
    "rarity": "prismatic",
    "live": true,
-   "effect": "Ulti kullanınca etrafında Yetenek Hızı ve Hareket Hızı veren bir alan açılır; içindeyken hasarının bir kısmı kadar vuran atışlar gönderirsin.",
+   "effect": "Ultini kullanınca etrafında Yetenek Hızı ve Hareket Hızı veren bir alan açılır; içindeyken hasarının bir kısmı kadar vuran atışlar gönderirsin.",
    "tags": [
     "ult",
     "haste"
-   ]
+   ],
+   "gameText": "Akım Bölgesi sihirdar büyüsünü kazanırsın.\n\nKullanıldığında 10 saniyeliğine bir alan oluşur. Alanın içindeyken %40 Hareket Hızı ile 150 Temel Yetenek Hızı kazanırsın ve rakiplere verdiğin hasarın %30 kadarını veren atışlar gönderirsin.\n\nAlan sona erdiğinde bekleme süresi başlar."
   },
   {
    "id": "swiftandsafe",
@@ -12022,7 +12163,8 @@
    "tags": [
     "dash",
     "health"
-   ]
+   ],
+   "gameText": "Atıldıktan veya yer değiştirdikten sonra 2 saniyeliğine 65–290 (seviyeye göre) (+%26 Yetenek Gücü + %65 ek Saldırı Gücü) Kalkan kazanırsın (5 sn. bekleme süresi)."
   },
   {
    "id": "symphonyofwar",
@@ -12035,7 +12177,8 @@
     "as",
     "ad",
     "sustain"
-   ]
+   ],
+   "gameText": "Ölümcül Tempo ve Yenilmez anahtar rünlerini kazanırsın.\nÖlümcül Tempo - Şampiyonlara saldırmak en fazla 6 defa birikecek şekilde saldırı hızı kazandırır. 6 yüke ulaştığında saldırıların fazladan hasar veren bir atış gönderir.\nYenilmez - Rakip şampiyonlara saldırdığında değişken kuvvet yükleri kazanırsın. 12 yüke ulaştığında şampiyonlara verdiğin hasarın belli bir bölümüne eşdeğer miktarda iyileşirsin."
   },
   {
    "id": "takeemdowndowndown",
@@ -12055,12 +12198,13 @@
    "nameEn": "Tank Engine",
    "rarity": "gold",
    "live": true,
-   "effect": "Her katılımda boyutun ve maksimum canın artar (sınırsız); ölünce birikimin çoğu gider.",
+   "effect": "Her katılımda boyutun ve azami canın artar (sınırsız); ölünce birikimin çoğu gider.",
    "tags": [
     "health",
     "big",
     "stack"
-   ]
+   ],
+   "gameText": "Bir rakibi alt ettiğinde boyutunu %5, azami canını ise %5 arttıran bir yük kazanırsın. Katledildiğinde yüklerinin %65 kadarını kaybedersin."
   },
   {
    "id": "tankitorleaveit",
@@ -12072,7 +12216,8 @@
    "tags": [
     "crit",
     "health"
-   ]
+   ],
+   "gameText": "Kritik vuruş ihtimalini (en fazla %50) kullanarak kritik savunma yapabilirsin. Kritik savunma, aldığın hasarı %20 azaltma ihtimaline sahiptir. Ayrıca %25 Kritik Vuruş İhtimali kazanırsın."
   },
   {
    "id": "tapdancer",
@@ -12085,7 +12230,8 @@
     "as",
     "mobility",
     "onhit"
-   ]
+   ],
+   "gameText": "Saldırıların, 10 Hareket Hızı kazandırır. her 100 Hareket Hızı için %10 Saldırı Hızı kazanırsın.\n\nBu güçlendirmeler sınırsız kez birikebilir ve yenilenebilir ama 5 saniye boyunca varlığını korur."
   },
   {
    "id": "terraind",
@@ -12104,7 +12250,7 @@
    "nameEn": "Terror",
    "rarity": "gold",
    "live": true,
-   "effect": "Seçilen yeteneği kullandığında etrafındaki rakipleri korkutursun.",
+   "effect": "Kartta yazan yeteneği kullandığında etrafındaki rakipleri korkutursun.",
    "tags": [
     "cc"
    ]
@@ -12166,7 +12312,8 @@
    "effect": "Zırh Delme ve Büyü Nüfuzu kazanırsın.",
    "tags": [
     "adaptive"
-   ]
+   ],
+   "gameText": "%18 Zırh Delme ve Büyü Nüfuzu kazanırsın."
   },
   {
    "id": "ticklemonster",
@@ -12186,12 +12333,13 @@
    "nameEn": "Titan's Resolve",
    "rarity": "prismatic",
    "live": true,
-   "effect": "Hasar alıp verdikçe yük biriktirir; Değişken Kuvvet, direnç, boyut ve dayanıklılık kazanırsın.",
+   "effect": "Hasar alıp verdikçe yük biriktirirsin; Değişken Kuvvet, direnç, boyut ve dayanıklılık kazanırsın.",
    "tags": [
     "health",
     "resist",
     "stack"
-   ]
+   ],
+   "gameText": "Şampiyonlara hasar verdiğinde veya onlardan hasar aldığında 6 saniyeliğine 1 Ezergeçerlik yükü kazanırsın. Her 8 Ezergeçerlik yükü için 25–75 (seviyeye göre) Değişken Kuvvet, 5–10 (seviyeye göre) Zırh, 5–10 (seviyeye göre) Büyü Direnci, %10 Boyut ve %8 Sıvışma kazanırsın.\n\nYük ne kadar fazlaysa o kadar hızlı kaybedilir."
   },
   {
    "id": "toothfairy",
@@ -12203,7 +12351,8 @@
    "tags": [
     "execute",
     "stack"
-   ]
+   ],
+   "gameText": "2,5 saniyeden kısa sürede bir rakip şampiyona canının %25 kadarından fazla hasar verdiğinde rakip bir Diş kaybeder.\n\nHedef başına 4 saniye bekleme süresi."
   },
   {
    "id": "tormentor",
@@ -12238,7 +12387,8 @@
    "effect": "Rastgele eklentiler kazanırsın.",
    "tags": [
     "econ"
-   ]
+   ],
+   "gameText": "2 rasgele eklenti kazanırsın."
   },
   {
    "id": "transmutegold",
@@ -12249,7 +12399,8 @@
    "effect": "Rastgele bir Altın eklenti kazanırsın.",
    "tags": [
     "econ"
-   ]
+   ],
+   "gameText": "Rasgele bir altın eklenti kazanırsın."
   },
   {
    "id": "transmuteprismatic",
@@ -12260,7 +12411,8 @@
    "effect": "Rastgele bir Prizmatik eklenti kazanırsın.",
    "tags": [
     "econ"
-   ]
+   ],
+   "gameText": "Rasgele bir prizmatik eklenti kazanırsın."
   },
   {
    "id": "triggeredinferno",
@@ -12281,7 +12433,7 @@
    "nameEn": "Tripleshot",
    "rarity": "prismatic",
    "live": true,
-   "effect": "Seçilen yetenek önündeki iki rakibi daha hedefler.",
+   "effect": "Kartta yazan yetenek önündeki iki rakibi daha hedefler.",
    "tags": [
     "skillshot",
     "aoe"
@@ -12346,7 +12498,8 @@
     "as",
     "onhit",
     "ranged"
-   ]
+   ],
+   "gameText": "Saldırıların ek bir hedefe %30 Hasar veren ve isabet halinde etkilerini uygulayan bir atış gönderir."
   },
   {
    "id": "ultbot",
@@ -12370,7 +12523,8 @@
    "tags": [
     "ult",
     "haste"
-   ]
+   ],
+   "gameText": "30 Ulti Hızı kazanırsın.\nUltini kullandıktan sonra temel yeteneklerinin bekleme süreleri sıfırlanır ve 15 saniyeliğine 300 Temel Yetenek Hızı kazanırsın (20 sn. bekleme süresi)."
   },
   {
    "id": "ultimaterecursion",
@@ -12381,7 +12535,8 @@
    "effect": "Ulti Hızı kazanırsın.",
    "tags": [
     "ult"
-   ]
+   ],
+   "gameText": "50 Ulti Hızı kazanırsın."
   },
   {
    "id": "ultimaterevolution",
@@ -12389,10 +12544,11 @@
    "nameEn": "Ultimate Revolution",
    "rarity": "prismatic",
    "live": true,
-   "effect": "Her turda bir kez ultini kullandıktan sonra yenilenir.",
+   "effect": "Ultin, her turda bir kez, kullandıktan sonra yenilenir.",
    "tags": [
     "ult"
-   ]
+   ],
+   "gameText": "Ultini kullandıktan sonra ultinin bekleme süresi sıfırlanır. Bu etki katledilme halinde veya 75 saniyede bir yenilenir."
   },
   {
    "id": "ultimateunstoppable",
@@ -12403,7 +12559,8 @@
    "effect": "Ultinden sonra birkaç saniye kitle kontrolüne bağışık olursun.",
    "tags": [
     "ult"
-   ]
+   ],
+   "gameText": "Ultini kullandıktan sonra 3 saniyeliğine kitle kontrolü etkilerine karşı bağışıklık kazanırsın (8 sn. bekleme süresi)."
   },
   {
    "id": "ultrahydra",
@@ -12415,7 +12572,8 @@
    "tags": [
     "item",
     "ad"
-   ]
+   ],
+   "gameText": "Bir Hydra eşyası tamamladığında bir Tiamat kazanırsın.\n\nHEDEF: Vahşi Hydra, İtikatsız Hydra ve Haşmetli Hydra eşyalarına sahip ol.\n\nÖDÜL: Ultra Hydra kazanırsın."
   },
   {
    "id": "upgradecollector",
@@ -12428,7 +12586,8 @@
     "item",
     "ad",
     "execute"
-   ]
+   ],
+   "gameText": "Tahsildar'ın pasifiyle rakipleri infaz etmek pasifin infaz eşiğini %0,5 arttırır ve fazladan 50 Altın kazandırır.\n\n250 Altın kazanırsın."
   },
   {
    "id": "upgradedeathfiregrasp",
@@ -12465,7 +12624,8 @@
    "tags": [
     "item",
     "health"
-   ]
+   ],
+   "gameText": "Donuk Işıltı ve Günateşi Kalkanı, Alev Kusan'dan etkilenen hedef başına 12 Altın kazandırır. 250 Altın kazanırsın."
   },
   {
    "id": "upgradeinfinityedge",
@@ -12478,7 +12638,8 @@
     "item",
     "crit",
     "ad"
-   ]
+   ],
+   "gameText": "500 Altın kazanırsın.\nEbedi Kılıç'a sahipken kritik vuruş ihtimalin rasgele ilave kritik vuruş hasarı verir. Bu hasar artarak en fazla kritik vuruş ihtimalinin %50 kadarı olabilir."
   },
   {
    "id": "upgradeinnervatinglocket",
@@ -12503,7 +12664,8 @@
     "item",
     "ad",
     "sustain"
-   ]
+   ],
+   "gameText": "Yetenek isabetlerin rakiplere karşı Biç etkisini tetikler. Vahşi Hydra'nın can çalması artarak %20 olur.\n\n500 Altın kazanırsın."
   },
   {
    "id": "upgradesheen",
@@ -12516,7 +12678,8 @@
     "item",
     "onhit",
     "haste"
-   ]
+   ],
+   "gameText": "Büyülükılıç etkilerin hedefin canının %4 kadarına eşdeğer miktarda ilave hasar verir ve hedefin canının %3,5 kadarına eşdeğer miktarda can yeniler. Ayrıca 250 Altın kazanırsın."
   },
   {
    "id": "upgradestormsurge",
@@ -12528,7 +12691,8 @@
    "tags": [
     "item",
     "ap"
-   ]
+   ],
+   "gameText": "Yıldırım Asası'nın Bora etkisi artık her zaman bir alanda patlayarak yakındaki tüm rakiplere azami canın %10 (+her 100 Yetenek Gücü için %2) kadarına eşdeğer miktarda büyü hasarı verir.\n\nİlk patlamadan isabet alan rakip şampiyonlar Bora ile işaretlenir.\n\n500 Altın kazanırsın."
   },
   {
    "id": "upgradesunderedsky",
@@ -12541,7 +12705,8 @@
     "item",
     "ad",
     "sustain"
-   ]
+   ],
+   "gameText": "Yarık Gökyüzü'nün hedef başına bekleme süresi azalarak 5 saniye olur ve seni eksik canının %15 kadarına eşdeğer miktarda iyileştirir.\n\n500 Altın kazanırsın."
   },
   {
    "id": "upgradeswordofblossomingdawn",
@@ -12554,7 +12719,8 @@
     "item",
     "support",
     "as"
-   ]
+   ],
+   "gameText": "%100 Saldırı Hızı kazanırsın.\n\nRakip şampiyonlara saldırdığında Seher Kılıcı'nın iyileştirme etkisi artarak %250 olur."
   },
   {
    "id": "upgradezhonyas",
@@ -12566,7 +12732,8 @@
    "tags": [
     "item",
     "ap"
-   ]
+   ],
+   "gameText": "Zhonya'nın Kumsaati'nin bekleme süresi azalarak 45 saniye olur. Artık Zhonya'nın Kumsaati, Maceracının Pazubendi veya Wooglet'in Cadı Şapkası'nın zamanı durdurma etkilerinde hareket edebilirsin ve süre boyunca %50 Hareket Hızı kazanırsın."
   },
   {
    "id": "upgradezzrotportal",
@@ -12589,7 +12756,8 @@
    "effect": "Belli aralıklarla, rakibin bir sonraki yeteneğini engelleyen bir büyü kalkanı kazanırsın.",
    "tags": [
     "resist"
-   ]
+   ],
+   "gameText": "Her 30 saniyede bir sonraki rakip yeteneğini engelleyen bir büyü kalkanı kazandırır."
   },
   {
    "id": "vulnerability",
@@ -12601,7 +12769,8 @@
    "tags": [
     "crit",
     "burn"
-   ]
+   ],
+   "gameText": "Eşyaların ve zamanla hasar veren etkilerin kritik vuruş yaparak %145 İlave Hasar verebilir.\n\n%25 Kritik Vuruş İhtimali kazanırsın."
   },
   {
    "id": "warlockjuicebox",
@@ -12613,7 +12782,8 @@
    "tags": [
     "sustain",
     "ap"
-   ]
+   ],
+   "gameText": "%10 (+her 100 Yetenek Gücü için %3,5) Mutlak Sömürü kazanırsın."
   },
   {
    "id": "weaponofdestiny",
@@ -12625,7 +12795,8 @@
    "tags": [
     "item",
     "stack"
-   ]
+   ],
+   "gameText": "İlk efsanevi eşyan Kaderin Silahı olur. Son 3 saniye içinde hasar verdiğin bir şampiyon katledildiğinde Kaderin Silahı'nın nitelikleri artar.\n\nKaderin Silahı satılamaz."
   },
   {
    "id": "weewooweewoo",
@@ -12637,7 +12808,8 @@
    "tags": [
     "support",
     "mobility"
-   ]
+   ],
+   "gameText": "Yakınındaki takım arkadaşlarının eksik canlarına göre onlara doğru ilerlerken en fazla %50 Hareket Hızı kazanırsın. İyileştirme ve kalkan etkilerin de hedefin eksik canına bağlı olarak en fazla %50 olacak şekilde artar."
   },
   {
    "id": "windspeakersblessing",
@@ -12645,10 +12817,11 @@
    "nameEn": "Windspeaker's Blessing",
    "rarity": "prismatic",
    "live": true,
-   "effect": "İyileştirme ve kalkanların hedefe birkaç saniye zırh ve Büyü Direnci de verir.",
+   "effect": "İyileştirme ve kalkanların hedefe birkaç saniye Zırh ve Büyü Direnci de verir.",
    "tags": [
     "support"
-   ]
+   ],
+   "gameText": "Yaptığın iyileştirme ve sağladığın kalkan, aynı zamanda hedefin zırhını ve büyü direncini 3 saniyeliğine 30–60 (seviyeye göre) arttırır."
   },
   {
    "id": "witchfulthinking",
@@ -12659,7 +12832,8 @@
    "effect": "Yetenek Gücü kazanırsın.",
    "tags": [
     "ap"
-   ]
+   ],
+   "gameText": "20–80 (seviyeye göre) Yetenek Gücü kazanırsın."
   },
   {
    "id": "withhaste",
@@ -12671,7 +12845,8 @@
    "tags": [
     "haste",
     "mobility"
-   ]
+   ],
+   "gameText": "%70 Yetenek Hızı Hareket Hızı kazanırsın."
   },
   {
    "id": "woogletswitchcap",
@@ -12679,11 +12854,12 @@
    "nameEn": "Wooglet's Witchcap",
    "rarity": "prismatic",
    "live": true,
-   "effect": "Aşırı Büyük Sopa kazanırsın. GÖREV: Rabadon’un Şapkası ve Zhonya’nın Kumsaati’ne sahip ol; ÖDÜL: Wooglet’in Cadı Şapkası.",
+   "effect": "Aşırı Büyük Sopa kazanırsın. GÖREV: Rabadon’un Şapkası ve Zhonya’nın Kumsaati’ne sahip ol. ÖDÜL: Wooglet’in Cadı Şapkası.",
    "tags": [
     "item",
     "ap"
-   ]
+   ],
+   "gameText": "Anında bir Aşırı Büyük Sopa kazanırsın.\n\nHEDEF: Rabadon'un Şapkası ve Zhonya'nın Kumsaati eşyalarına sahip ol.\n\nÖDÜL: Wooglet'in Cadı Şapkası kazanırsın."
   },
   {
    "id": "yowchmycoins",
@@ -12706,7 +12882,8 @@
    "tags": [
     "crit",
     "as"
-   ]
+   ],
+   "gameText": "%25 (+her 100 Yetenek Gücü için %5) Kritik Vuruş İhtimali ve %35 (+her 100 Yetenek Gücü için %5) Saldırı Hızı kazanırsın."
   }
  ],
  "editorial": {
@@ -12761,7 +12938,7 @@
      {
       "tier": "A",
       "augment": "phenomenalevil",
-      "why": "Her isabet kalıcı Yetenek Gücü; poke ile birikir."
+      "why": "Her isabet kalıcı Yetenek Gücü; uzaktan hasarla birikir."
      }
     ],
     "avoid": [
@@ -13161,5 +13338,71 @@
     "note": "Katılımla büyüyor"
    }
   ]
+ },
+ "news": [
+  {
+   "id": "uygulama-2026-12",
+   "date": "2026-12-21",
+   "kind": "uygulama",
+   "title": "Yeni: hızlı kart seçimi ve gerçek değerler",
+   "body": "Seçim Asistanı’nda kartları artık ikon ızgarasından tek dokunuşla seçebilirsin. Eklenti sayfalarında oyunun kendi açıklaması gerçek sayılarıyla görünüyor. Bir öneriye katılmıyorsan sonuç ekranındaki “Bu öneri yanlış” düğmesiyle bize yazabilirsin."
+  },
+  {
+   "id": "yama-26.24",
+   "date": "2026-12-18",
+   "kind": "yama",
+   "title": "26.24 yaması: 45 yeni eklenti",
+   "body": "ARAM: Şamata havuzuna 45 yeni eklenti girdi, 20 eklenti çıktı. Uygulamadaki şampiyonlar, eklentiler ve öneriler bu yamaya göre güncellendi.",
+   "augments": [
+    "arcaneaxiom",
+    "armoredimpact",
+    "bees",
+    "bigshot",
+    "bluebarrier",
+    "bouncingbees",
+    "brassblast",
+    "crimsoncobalt",
+    "doom",
+    "doubletime",
+    "enchantingbutterflies",
+    "flowofspirit",
+    "fortified",
+    "fruitify",
+    "getjinxed",
+    "giftofthedrowned",
+    "grouphug",
+    "handsoffthetalent",
+    "heavy",
+    "heavyisthecrown",
+    "jeweledbracelet",
+    "lichbrain",
+    "lonelywarrior",
+    "moshmonster",
+    "mysticguard",
+    "nomananoproblem",
+    "onehitwonder",
+    "power",
+    "recoil",
+    "rise",
+    "salvation",
+    "sapmagic",
+    "slimetime",
+    "soundbarrier",
+    "steadfasterpresence",
+    "stillhere",
+    "takeemdowndowndown",
+    "theboomandthebass",
+    "thirdtimestheharm",
+    "thrash",
+    "ticklemonster",
+    "totentanz",
+    "ultimaterecursion",
+    "upgradestormsurge",
+    "weaponofdestiny"
+   ]
+  }
+ ],
+ "contact": {
+  "email": ""
  }
 }
